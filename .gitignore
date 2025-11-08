@@ -1,0 +1,9 @@
+# Archivos de configuración secretos
+.env
+
+# Dependencias del proyecto
+node_modules/
+
+# Archivos de log y compilación
+*.log
+dist/

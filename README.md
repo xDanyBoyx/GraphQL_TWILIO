@@ -1,0 +1,1 @@
+EL ARCHIVO .env y las dependencias node han sido ignoradas. Para implementarlas en el proyecto use su propia API en TWILIO y coloque la KEY proporcionada para enlazarla con la de este proyecto. En el caso de los modulos de node, solo correr en terminal el comadno npm install
